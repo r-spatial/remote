@@ -33,6 +33,6 @@ and its functions.
 \author{
 Tim Appelhans, Florian Detsch, Thomas Nauss\cr
 \cr
-\emph{Maintainer:} Tim Appelhans \email{tim.appelhans@gmail.com}
+\emph{Maintainer:} Tim Appelhans \email{tappelhans@tutamail.com}
 }
 \keyword{package}

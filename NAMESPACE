@@ -28,16 +28,24 @@ import(Rcpp)
 import(methods)
 import(parallel)
 import(terra)
-importFrom(grDevices,hcl)
-importFrom(grDevices,hcl.colors)
-importFrom(graphics,abline)
-importFrom(graphics,layout)
-importFrom(graphics,polygon)
-importFrom(graphics,title)
-importFrom(stats,cov.wt)
-importFrom(stats,na.exclude)
-importFrom(stats,pt)
-importFrom(stats,var)
-importFrom(utils,read.csv)
-importFrom(utils,write.table)
+importFrom(grDevices,
+  hcl,
+  hcl.colors
+)
+importFrom(graphics,
+  abline,
+  layout,
+  polygon,
+  title
+)
+importFrom(stats,
+  cov.wt,
+  na.exclude,
+  pt,
+  var
+)
+importFrom(utils,
+  read.csv,
+  write.table
+)
 useDynLib(remote)

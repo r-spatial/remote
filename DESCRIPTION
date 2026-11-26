@@ -5,7 +5,7 @@ Authors@R:
     c(person(given = "Tim",
              family = "Appelhans",
              role = c("cre", "aut"),
-             email = "tim.appelhans@gmail.com"),
+             email = "tappelhans@tutamail.com"),
       person(given = "Florian",
              family = "Detsch",
              role = "aut",
@@ -13,7 +13,7 @@ Authors@R:
       person(given = "Thomas",
              family = "Nauss",
              role = "ctb"))
-Maintainer: Tim Appelhans <tim.appelhans@gmail.com>
+Maintainer: Tim Appelhans <tappelhans@tutamail.com>
 Description: Empirical orthogonal teleconnections in R.
     'remote' is short for 'R(-based) EMpirical Orthogonal TEleconnections'.
     It implements a collection of functions to facilitate empirical
@@ -42,6 +42,5 @@ Suggests:
 LinkingTo: Rcpp
 Roxygen: list(markdown = TRUE)
 Encoding: UTF-8
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
 LazyData: true
-RoxygenNote: 7.3.3
