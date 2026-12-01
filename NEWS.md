@@ -1,3 +1,13 @@
+# remote 1.3.0 (2026-11-30)
+
+#### ✨ features and improvements
+
+  * `anomalize()` fails gracefully if 'reference' is not a raster object, and
+    uses the 1st layer (with a warning) if a multi-layer object is supplied.
+  * `denoise()` fails gracefully if neither 'expl.var' nor 'k' are supplied.
+  * all functionality migrated from {raster} to {terra}.
+
+
 # remote 1.2.3 (2025-04-12)
 
 #### 💬 documentation etc
